@@ -7,11 +7,11 @@ Vectorize uses the famous [Potrace](http://potrace.sourceforge.net/) by Peter Se
 
 Vectorize is released under the [GNU General Public License](https://github.com/dalefugier/Vectorize/blob/master/LICENSE) (GPL, or “free software”). 
 
-### Usage
+## Usage
 
 <img src="https://github.com/dalefugier/Vectorize/raw/main/Bonus/Command.png">
 
-The following tool is required to build Vectorize:
+### Threshold
 
 - [Microsoft Visual Studio](https://visualstudio.microsoft.com/)
 - [Apple Xcode](https://developer.apple.com/xcode/)
