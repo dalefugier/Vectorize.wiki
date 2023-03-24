@@ -8,6 +8,15 @@ Vectorize is released under the [GNU General Public License](https://github.com/
 
 ## Usage
 
+Select one of the supported image file types]:
+
+- Bitmap (.bmp)
+- GIF (.gif)
+- JPG (.jpg)
+- PNG (.png)
+- TIFF (.tif)
+
+
 <img src="https://github.com/dalefugier/Vectorize/raw/main/Bonus/Command.png">
 
 ### Threshold
