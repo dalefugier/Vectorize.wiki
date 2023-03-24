@@ -6,6 +6,8 @@ Vectorize uses the famous [Potrace](http://potrace.sourceforge.net/) by Peter Se
 
 Vectorize is released under the [GNU General Public License](https://github.com/dalefugier/Vectorize/blob/master/LICENSE) (GPL, or “free software”). 
 
+Use Rhino's `PackageManager` command to download and install the latest version.
+
 ## Usage
 
 1. Run the `Vectorize` command.
