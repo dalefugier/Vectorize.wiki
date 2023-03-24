@@ -8,9 +8,9 @@ Vectorize is released under the [GNU General Public License](https://github.com/
 
 ## Usage
 
-Run the `Vectorize` command.
+1. Run the `Vectorize` command.
 
-Select one of the supported image file types]:
+2. Select one of the supported image file types]:
 
 - Bitmap (.bmp)
 - GIF (.gif)
@@ -18,7 +18,9 @@ Select one of the supported image file types]:
 - PNG (.png)
 - TIFF (.tif, .tiff)
 
-Set the vectorize parameters and click `OK`.
+3. Set the vectorize parameters.
+
+4. Click `OK`.
 
 ## Vectorize parameters
 
