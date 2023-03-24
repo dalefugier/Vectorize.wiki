@@ -9,6 +9,8 @@ Vectorize is released under the [GNU General Public License](https://github.com/
 
 ### Usage
 
+<img src="https://github.com/dalefugier/Vectorize/raw/main/Bonus/Command.png">
+
 The following tool is required to build Vectorize:
 
 - [Microsoft Visual Studio](https://visualstudio.microsoft.com/)
