@@ -1,4 +1,5 @@
 # Vectorize
+
 Vectorize is a free, open source image tracing plug-in for Rhino 8.
 
 <img width="128" height="128" src="https://github.com/dalefugier/Vectorize/raw/main/Bonus/Vectorize.png">
@@ -13,18 +14,29 @@ Vectorize is released under the [GNU General Public License](https://github.com/
 
 ### Threshold
 
-- [Microsoft Visual Studio](https://visualstudio.microsoft.com/)
-- [Apple Xcode](https://developer.apple.com/xcode/)
- 
-Note, the solution uses the [RhinoCommon](https://www.nuget.org/packages/rhinocommon) package available on [NuGet](https://www.nuget.org/).
+Bitmap thresholding parameter, used to weight colors to either black or white.
 
-## License
+The default value is 0.45. The range is from 0.0 to 1.0.
 
-This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.
+### Speckles
 
-This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.
+Used to de-speckle the bitmap to be traced, by removing all curves whose enclosed area is below the given threshold.
 
-You should have received a copy of the GNU General Public License along with this program; if not, write to the Free Software Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301, USA. See also http://www.gnu.org/.
+The default for the parameter is 2, and the range is from 0 to 100.
 
-See the file [LICENSE](https://github.com/dalefugier/Vectorize/blob/master/LICENSE) for details.
+### Smooth corners
+
+The threshold for the detection of corners. It controls the smoothness of the traced curve. 
+
+The default is 1.0, and the range is from 0.0 (polygon) to 1.34 (no corners).
+
+### Optimize
+
+Defines the amount of error allowed in this simplification. Larger values tend to decrease the number of segments, at the expense of less accuracy. For most purposes, the default value is a good tradeoff between space and accuracy.
+
+The default is 0.2, and the range is from 0.0 to 1.0. 
+
+### Include border
+
+Include a rectangle curve that bounds the extends of the bitmap.
 
