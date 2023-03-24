@@ -56,6 +56,8 @@ Include a rectangle curve that bounds the extends of the bitmap.
 
 ## Output
 
+The image's horizontal and vertical pixel-per-inch and scale are determined, and the output curves based on these values and the active model’s unit system. The hope is to create curves of a reasonable size.
+
 All output curves are closed, and therefore the endpoint of the final segment also coincides with the starting point of the first one. 
 
-The image's horizontal and vertical pixel-per-inch and scale are determined, and the output curves based on these values and the active model’s unit system. The hope is to create curves of a reasonable size.
+Output curves are grouped for easy selection and transformation.
