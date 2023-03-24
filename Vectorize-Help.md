@@ -10,7 +10,7 @@ Vectorize is released under the [GNU General Public License](https://github.com/
 
 1. Run the `Vectorize` command.
 
-2. Select one of the supported image file types]:
+2. Select one of the supported image file types:
 
 - Bitmap (.bmp)
 - GIF (.gif)
