@@ -18,7 +18,9 @@ Select one of the supported image file types]:
 - PNG (.png)
 - TIFF (.tif, .tiff)
 
-Set the tracing parameters and click `OK`.
+Set the vectorize parameters and click `OK`.
+
+## Vectorize parameters
 
 <img src="https://github.com/dalefugier/Vectorize/raw/main/Bonus/Command.png">
 
