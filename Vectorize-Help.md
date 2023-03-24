@@ -30,7 +30,7 @@ The default is 1.0, and the range is from 0.0 (polygon) to 1.34 (no corners).
 
 ### Optimize
 
-Defines the amount of error allowed in this simplification. Larger values tend to decrease the number of segments, at the expense of less accuracy. For most purposes, the default value is a good tradeoff between space and accuracy.
+Optimize paths by replacing sequences of Bézier segments with single segments. Larger values tend to decrease the number of segments, at the expense of less accuracy. For most purposes, the default value is a good tradeoff between space and accuracy.
 
 The default is 0.2, and the range is from 0.0 to 1.0. 
 
