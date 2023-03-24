@@ -18,7 +18,7 @@ The default value is 0.45. The range is from 0.0 to 1.0.
 
 ### Speckles
 
-Used to de-speckle the bitmap to be traced, by removing all curves whose enclosed area is below the given threshold.
+Used to de-speckle the bitmap to be traced by removing all curves whose enclosed area is below the given threshold.
 
 The default for the parameter is 2, and the range is from 0 to 100.
 
@@ -38,3 +38,8 @@ The default is 0.2, and the range is from 0.0 to 1.0.
 
 Include a rectangle curve that bounds the extends of the bitmap.
 
+## Output
+
+All output curves are closed, and therefore the endpoint of the final segment also coincides with the starting point of the first one. 
+
+The image's horizontal and vertical pixel-per-inch and scale are determined, and the output curves based on these values and the active model’s unit system. The hope is to create curves of a reasonable size.
