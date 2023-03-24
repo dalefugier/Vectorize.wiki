@@ -12,10 +12,9 @@ Select one of the supported image file types]:
 
 - Bitmap (.bmp)
 - GIF (.gif)
-- JPG (.jpg)
+- JPG (.jpg, .jpeg)
 - PNG (.png)
-- TIFF (.tif)
-
+- TIFF (.tif, .tiff)
 
 <img src="https://github.com/dalefugier/Vectorize/raw/main/Bonus/Command.png">
 
