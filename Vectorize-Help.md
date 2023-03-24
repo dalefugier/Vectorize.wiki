@@ -8,6 +8,8 @@ Vectorize is released under the [GNU General Public License](https://github.com/
 
 ## Usage
 
+Run the `Vectorize` command.
+
 Select one of the supported image file types]:
 
 - Bitmap (.bmp)
@@ -15,6 +17,8 @@ Select one of the supported image file types]:
 - JPG (.jpg, .jpeg)
 - PNG (.png)
 - TIFF (.tif, .tiff)
+
+Set the tracing parameters and click `OK`.
 
 <img src="https://github.com/dalefugier/Vectorize/raw/main/Bonus/Command.png">
 
